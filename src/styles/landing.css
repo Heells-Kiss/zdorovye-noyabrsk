@@ -930,13 +930,14 @@
   border-radius: var(--radius-sm);
   overflow: hidden;
   border: 1px solid rgba(251, 246, 241, 0.16);
-  background: #251917;
+  background: #F2EFE9;
 }
 
-.location-scheme svg {
+.location-scheme iframe {
   display: block;
   width: 100%;
-  height: auto;
+  height: 280px;
+  border: 0;
 }
 
 .contact-buttons {
