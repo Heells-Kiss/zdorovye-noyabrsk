@@ -1,0 +1,41 @@
+:root {
+  /* Палитра «Мягкая эстетика и уход» — шампань, тёплый кашемир, пыльная роза и глубокий шоколад */
+  --bg-page: #fbf6f1;
+  --bg-surface: #ffffff;
+  --bg-cream: #f2e8df;
+  --bg-deep: #2f211e;
+  --bg-deep-darker: #221715;
+
+  /* Текст */
+  --ink-primary: #2f211e;
+  --ink-secondary: #685550;
+  --ink-muted: #8f7b75;
+  --ink-on-dark: #fbf6f1;
+  --ink-on-dark-muted: rgba(251, 246, 241, 0.78);
+
+  /* Акценты */
+  --accent-rose: #b06b74;
+  --accent-rose-hover: #96555e;
+  --accent-rose-soft: #f4e4e6;
+  --accent-bronze: #c9a18b;
+
+  /* Границы и тени */
+  --border-subtle: rgba(47, 33, 30, 0.12);
+  --border-strong: rgba(47, 33, 30, 0.24);
+  --shadow-card: 0 2px 10px rgba(47, 33, 30, 0.04);
+  --shadow-modal: 0 20px 50px rgba(34, 23, 21, 0.24);
+
+  /* Типографика */
+  --font-display: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  /* Скругления */
+  --radius-xs: 6px;
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-pill: 999px;
+
+  --container-max: 1180px;
+  --header-height: 74px;
+  --ease-smooth: cubic-bezier(0.22, 1, 0.36, 1);
+}

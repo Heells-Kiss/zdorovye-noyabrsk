@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <title>Шаблон поста ВК</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Manrope:wght@500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --champagne: #FBF6F1;
+    --cashmere: #F2E8DF;
+    --chocolate: #2F211E;
+    --espresso: #221715;
+    --taupe: #685550;
+    --rose: #B06B74;
+    --rose-soft: #F4E4E6;
+    --bronze: #C9A18B;
+    --serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+    --sans: 'Manrope', 'Segoe UI', Arial, sans-serif;
+  }
+  html, body {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    font-family: var(--sans);
+    color: var(--chocolate);
+    background: var(--champagne);
+    -webkit-font-smoothing: antialiased;
+  }
+
+    body { width: 1080px; height: 1080px; position: relative; }
+    
+            body {
+              background: var(--champagne);
+              padding: 58px;
+              display: flex;
+              flex-direction: column;
+              justify-content: space-between;
+            }
+            .top-bar {
+              display: flex;
+              justify-content: space-between;
+              align-items: center;
+              padding-bottom: 24px;
+              border-bottom: 2px solid rgba(47, 33, 30, 0.14);
+            }
+            .brand {
+              display: flex;
+              align-items: center;
+              gap: 14px;
+              font-size: 22px;
+              font-weight: 700;
+            }
+            .mark {
+              width: 46px;
+              height: 46px;
+              border-radius: 8px;
+              background: var(--chocolate);
+              color: var(--champagne);
+              font-family: var(--serif);
+              font-size: 24px;
+              display: flex;
+              align-items: center;
+              justify-content: center;
+            }
+            .tag {
+              padding: 8px 18px;
+              border-radius: 6px;
+              background: var(--rose-soft);
+              color: var(--rose);
+              font-size: 20px;
+              font-weight: 700;
+            }
+            .middle {
+              display: grid;
+              grid-template-columns: 1.08fr 0.92fr;
+              gap: 36px;
+              align-items: center;
+              margin-block: 24px;
+            }
+            h2 {
+              font-family: var(--serif);
+              font-size: 66px;
+              font-weight: 700;
+              line-height: 1.04;
+              margin-bottom: 20px;
+            }
+            .steps {
+              display: flex;
+              flex-direction: column;
+              gap: 14px;
+              font-size: 24px;
+              color: var(--taupe);
+            }
+            .steps strong {
+              color: var(--chocolate);
+            }
+            .photo-box {
+              border-radius: 16px;
+              overflow: hidden;
+              height: 520px;
+              border: 1px solid rgba(47, 33, 30, 0.14);
+            }
+            .photo-box img {
+              width: 100%;
+              height: 100%;
+              object-fit: cover;
+            }
+            .bottom-bar {
+              padding: 24px 30px;
+              border-radius: 12px;
+              background: var(--chocolate);
+              color: var(--champagne);
+              display: flex;
+              justify-content: space-between;
+              align-items: center;
+              font-size: 22px;
+              font-weight: 600;
+            }
+            .bottom-phone {
+              color: var(--bronze);
+              font-size: 26px;
+              font-weight: 700;
+            }
+            
+  </style>
+</head>
+<body>
+
+            <div class="top-bar">
+              <div class="brand">
+                <div class="mark">ЦЗ</div>
+                <span>Центр Здоровья · Ноябрьск</span>
+              </div>
+              <div class="tag">Комплексный курс</div>
+            </div>
+            <div class="middle">
+              <div>
+                <h2>Кедровая бочка + SPA-уход</h2>
+                <div class="steps">
+                  <div><strong>1.</strong> Кедровая фитобочка (15–20 мин)</div>
+                  <div><strong>2.</strong> Скрабирование всего тела</div>
+                  <div><strong>3.</strong> Обёртывание ламинарией или шоколадом</div>
+                </div>
+              </div>
+              <div class="photo-box">
+                <img src="file:///Z:/antigravity/site%20bussines/vk-design/assets/body-care.jpg" alt="" />
+              </div>
+            </div>
+            <div class="bottom-bar">
+              <span>ул. Советская, 93 (рядом с ТК «Север»)</span>
+              <span class="bottom-phone">+7 (3496) 30-07-88</span>
+            </div>
+            
+</body>
+</html>

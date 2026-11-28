@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <title>Карточка услуги ВК</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Manrope:wght@500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --champagne: #FBF6F1;
+    --cashmere: #F2E8DF;
+    --chocolate: #2F211E;
+    --espresso: #221715;
+    --taupe: #685550;
+    --rose: #B06B74;
+    --rose-soft: #F4E4E6;
+    --bronze: #C9A18B;
+    --serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+    --sans: 'Manrope', 'Segoe UI', Arial, sans-serif;
+  }
+  html, body {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    font-family: var(--sans);
+    color: var(--chocolate);
+    background: var(--champagne);
+    -webkit-font-smoothing: antialiased;
+  }
+
+    body { width: 1080px; height: 1080px; position: relative; }
+    
+            body {
+              background: var(--chocolate);
+              color: var(--champagne);
+              padding: 64px;
+              display: flex;
+              flex-direction: column;
+              justify-content: space-between;
+            }
+            .top-row {
+              display: flex;
+              justify-content: space-between;
+              align-items: center;
+              padding-bottom: 24px;
+              border-bottom: 1px solid rgba(251, 246, 241, 0.18);
+            }
+            .cat {
+              font-size: 22px;
+              font-weight: 700;
+              color: var(--bronze);
+            }
+            .tag {
+              padding: 8px 18px;
+              border-radius: 6px;
+              background: var(--rose);
+              color: #ffffff;
+              font-size: 20px;
+              font-weight: 700;
+            }
+            h2 {
+              font-family: var(--serif);
+              font-size: 76px;
+              font-weight: 700;
+              line-height: 1.04;
+              margin-bottom: 20px;
+            }
+            .desc {
+              font-size: 26px;
+              color: rgba(251, 246, 241, 0.82);
+              line-height: 1.45;
+              margin-bottom: 36px;
+            }
+            .items {
+              border-top: 1px solid rgba(251, 246, 241, 0.22);
+            }
+            .item-row {
+              display: flex;
+              justify-content: space-between;
+              align-items: center;
+              padding: 24px 0;
+              border-bottom: 1px solid rgba(251, 246, 241, 0.14);
+              font-size: 28px;
+            }
+            .item-price {
+              color: var(--bronze);
+              font-weight: 700;
+            }
+            .foot {
+              display: flex;
+              justify-content: space-between;
+              align-items: center;
+              padding: 24px 30px;
+              border-radius: 12px;
+              background: var(--champagne);
+              color: var(--chocolate);
+              font-size: 23px;
+              font-weight: 700;
+            }
+            
+  </style>
+</head>
+<body>
+
+            <div class="top-row">
+              <div class="cat">Водные и термопроцедуры · ЦЗ Ноябрьск</div>
+              <div class="tag">Тонус и тепло</div>
+            </div>
+            <div>
+              <h2>Кедровая бочка и гидропатия</h2>
+              <div class="desc">Прогрев с фитосборами, контрастный душ Шарко и подводный душ-массаж в тёплой ванне.</div>
+              <div class="items">
+                <div class="item-row"><span>Кедровая фитобочка</span><span class="item-price">от 600 ₽</span></div>
+                <div class="item-row"><span>Душ Шарко</span><span class="item-price">от 990 ₽</span></div>
+                <div class="item-row"><span>Подводный душ-массаж</span><span class="item-price">от 1 900 ₽</span></div>
+              </div>
+            </div>
+            <div class="foot">
+              <span>ул. Советская, 93 (цоколь, у ТК «Север»)</span>
+              <span style="color:#B06B74;">+7 (3496) 30-07-88</span>
+            </div>
+            
+</body>
+</html>
