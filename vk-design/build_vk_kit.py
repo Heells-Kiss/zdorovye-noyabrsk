@@ -271,9 +271,9 @@ def make_templates() -> list[tuple[str, int, int, str]]:
                 </div>
               </div>
               <div>
-                <h1>Массаж, коррекция фигуры и водные процедуры</h1>
+                <h1>Массаж, подводный душ-массаж и кедровые фитобочки</h1>
                 <div class="services-line">
-                  Ручной массаж · LPG и RF-лифтинг · Душ Шарко · Подводный душ-массаж · Кедровая бочка
+                  Ручной и детский массаж · Для беременных · Подводный душ-массаж · Две фитобочки · LPG
                 </div>
               </div>
               <div class="meta-bar">
@@ -409,10 +409,10 @@ def make_templates() -> list[tuple[str, int, int, str]]:
               </div>
 
               <div class="list">
-                <div class="list-item"><span>Кедровая фитобочка</span><span class="list-price">от 600 ₽</span></div>
-                <div class="list-item"><span>Душ Шарко</span><span class="list-price">от 990 ₽</span></div>
-                <div class="list-item"><span>LPG, RF, кавитация</span><span class="list-price">от 1 000 ₽</span></div>
-                <div class="list-item"><span>Ручной и детский массаж</span><span class="list-price">по записи</span></div>
+                <div class="list-item"><span>Кедровая фитобочка (1, 1+)</span><span class="list-price">600 ₽</span></div>
+                <div class="list-item"><span>Подводный душ-массаж</span><span class="list-price">1 900–2 200 ₽</span></div>
+                <div class="list-item"><span>LPG-массаж и аппараты</span><span class="list-price">от 800 ₽</span></div>
+                <div class="list-item"><span>Ручной, детский и для мам</span><span class="list-price">от 1 000 ₽</span></div>
               </div>
 
               <div class="footer-box">
@@ -427,7 +427,7 @@ def make_templates() -> list[tuple[str, int, int, str]]:
     # 4-7. Плитки меню ВК 752x512 (соотношение 376x256 x2 для высокой чёткости)
     menu_cards = [
         ("04-menu-booking-752x512", "#B06B74", "#FFFFFF", "rgba(255,255,255,0.86)", "01", "Записаться", "Подберём удобное время и курс"),
-        ("05-menu-price-752x512", "#2F211E", "#FBF6F1", "#C9A18B", "02", "Услуги и прайс", "Массаж, LPG, Шарко, бочка от 600 ₽"),
+        ("05-menu-price-752x512", "#2F211E", "#FBF6F1", "#C9A18B", "02", "Услуги и прайс", "Массаж, гидромассаж, бочка от 600 ₽"),
         ("06-menu-programs-752x512", "#F2E8DF", "#2F211E", "#685550", "03", "Абонементы", "Комплексные программы со скидкой"),
         ("07-menu-address-752x512", "#FBF6F1", "#2F211E", "#685550", "04", "Как найти", "ул. Советская, 93 · у ТК «Север»"),
     ]
@@ -712,12 +712,12 @@ def make_templates() -> list[tuple[str, int, int, str]]:
               <div class="tag">Тонус и тепло</div>
             </div>
             <div>
-              <h2>Кедровая бочка и гидропатия</h2>
-              <div class="desc">Прогрев с фитосборами, контрастный душ Шарко и подводный душ-массаж в тёплой ванне.</div>
+              <h2>Водные процедуры и фитобочки</h2>
+              <div class="desc">Прогрев в двух кедровых фитобочках (взрослая и детская / 1, 1+) и подводный душ-массаж в тёплой ванне.</div>
               <div class="items">
-                <div class="item-row"><span>Кедровая фитобочка</span><span class="item-price">от 600 ₽</span></div>
-                <div class="item-row"><span>Душ Шарко</span><span class="item-price">от 990 ₽</span></div>
-                <div class="item-row"><span>Подводный душ-массаж</span><span class="item-price">от 1 900 ₽</span></div>
+                <div class="item-row"><span>Кедровая фитобочка</span><span class="item-price">600 ₽</span></div>
+                <div class="item-row"><span>Подводный душ-массаж</span><span class="item-price">1 900–2 200 ₽</span></div>
+                <div class="item-row"><span>Обёртывание ламинарией</span><span class="item-price">2 500 ₽</span></div>
               </div>
             </div>
             <div class="foot">
@@ -828,7 +828,7 @@ def make_templates() -> list[tuple[str, int, int, str]]:
             </div>
             <div>
               <h2>Свободные окошки на этой неделе</h2>
-              <div class="sub">Можно записаться на ручной массаж, LPG, душ Шарко или в кедровую бочку.</div>
+              <div class="sub">Можно записаться на ручной массаж, подводный душ-массаж, LPG или в кедровую бочку.</div>
               <div class="slots">
                 <div class="slot"><span class="day">Вторник / Четверг</span><span class="time">11:30 · 15:00 · 18:30</span></div>
                 <div class="slot"><span class="day">Среда / Пятница</span><span class="time">10:00 · 13:30 · 17:00</span></div>
@@ -916,7 +916,7 @@ def make_templates() -> list[tuple[str, int, int, str]]:
                 <div class="desc">Для уменьшения объёмов, тонуса кожи и лимфодренажа. Доступны абонементы.</div>
               </div>
               <div class="foot">
-                <div class="price">от 1 000 ₽ / сеанс</div>
+                <div class="price">от 800 ₽ / сеанс</div>
                 <div class="addr">Советская, 93 · +7 (3496) 30-07-88</div>
               </div>
             </div>

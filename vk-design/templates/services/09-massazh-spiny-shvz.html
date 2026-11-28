@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <title>Массаж спины + ШВЗ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: 1080px;
+      height: 1080px;
+      overflow: hidden;
+      font-family: 'Manrope', 'Segoe UI', Arial, sans-serif;
+      background: #FBF6F1;
+      color: #2F211E;
+      -webkit-font-smoothing: antialiased;
+    }
+    .photo-wrap {
+      position: relative;
+      width: 1080px;
+      height: 676px;
+      background: #EDE3DA;
+      overflow: hidden;
+    }
+    .photo-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 22%;
+      display: block;
+      filter: saturate(0.94) contrast(1.03);
+    }
+    .photo-wrap::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(47, 33, 30, 0.04) 65%, rgba(47, 33, 30, 0.14) 100%);
+      pointer-events: none;
+    }
+    .panel {
+      width: 1080px;
+      height: 404px;
+      background: #FBF6F1;
+      border-top: 5px solid #B06B74;
+      padding: 34px 54px 30px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .top-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .cat {
+      font-size: 22px;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: #B06B74;
+    }
+    .pill {
+      padding: 7px 18px;
+      border-radius: 6px;
+      background: #F2E8DF;
+      border: 1px solid rgba(47, 33, 30, 0.12);
+      color: #2F211E;
+      font-size: 20px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+    .title-block {
+      margin-top: 6px;
+    }
+    h1 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 62px;
+      font-weight: 700;
+      line-height: 1.02;
+      color: #2F211E;
+      margin-bottom: 12px;
+    }
+    .sub {
+      font-size: 26px;
+      font-weight: 500;
+      line-height: 1.32;
+      color: #685550;
+    }
+    .foot {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 18px;
+      border-top: 1px solid rgba(47, 33, 30, 0.14);
+      font-size: 22px;
+      font-weight: 700;
+      color: #685550;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      color: #2F211E;
+    }
+    .mark {
+      width: 34px;
+      height: 34px;
+      border-radius: 7px;
+      background: #2F211E;
+      color: #FBF6F1;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 18px;
+      font-weight: 700;
+    }
+  </style>
+</head>
+<body>
+  <div class="photo-wrap">
+    <img src="file:///Z:/antigravity/site%20bussines/vk-design/assets/service-back-shvz.jpg" alt="" />
+  </div>
+  <div class="panel">
+    <div>
+      <div class="top-meta">
+        <div class="cat">Ручной массаж</div>
+        <div class="pill">Хит записи</div>
+      </div>
+      <div class="title-block">
+        <h1>Массаж спины + ШВЗ</h1>
+        <div class="sub">Проработка шейно-воротниковой зоны, плеч и поясницы</div>
+      </div>
+    </div>
+    <div class="foot">
+      <div class="brand">
+        <span class="mark">ЦЗ</span>
+        <span>Центр Здоровья · ул. Советская, 93</span>
+      </div>
+      <span style="color: #B06B74;">По записи</span>
+    </div>
+  </div>
+</body>
+</html>
